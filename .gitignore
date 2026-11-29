@@ -1,0 +1,32 @@
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Java compilation and build outputs
+*.class
+bin/
+build/
+out/
+target/
+.gradle/
+
+# IDE metadata (shared VS Code settings remain trackable)
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+
+# Logs and local runtime files
+*.log
+*.pid
+
+# Local environment and secret material
+.env
+.env.*
+!.env.example
+*.jks
+*.p12
+*.pfx
+*.pem
+*.key
