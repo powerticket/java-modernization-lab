@@ -4,8 +4,13 @@
 This repository is a long-term learning lab for a developer experienced in Java 8 financial-services systems, transitioning to modern Java and eventually building a mock finance web service. Teach by comparing Java 8 with Java 17/21/25, not by repeating introductory Java concepts.
 
 ## Language and workflow
-- Communicate with the user in Korean. Keep code identifiers and standard technical terminology in English.
+- Use Korean for all user-facing communication and repository prose authored on the user's behalf, including progress updates, final reports, commit subjects and bodies, pull request titles and descriptions, issue text, and review comments. Use English only where exact text or an identifier is technically required, such as code identifiers, branch names, commands, file paths, API names, exact error messages, or quoted source text, and explain those items in Korean.
 - Work incrementally: explain the current step, perform only the requested changes, verify results, and wait for confirmation before proceeding.
+- Once the requested scope is clear, proceed with reversible local work such as editing, formatting, and testing; verify it and present the result without repeatedly blocking on approval.
+- Pause for explicit approval before irreversible or difficult-to-recover actions, including force-pushes, deployments, destructive data changes, security or permission changes, and external communications.
+- Use a focused branch and pull request for changes with material or uncertain blast radius, including architecture, public APIs, persistence or schema, security and authentication, dependencies, CI/CD, runtime configuration, broad refactoring, and agent instruction or policy files.
+- Small, isolated, verified, and easily reverted corrections such as typos, formatting, comments, or narrow documentation fixes may be pushed directly only when the user has explicitly authorized publication.
+- Editing does not authorize committing, pushing, opening a pull request, or merging. Treat each as a separate publication action. Opening a pull request never authorizes merging it.
 - Before editing, inspect existing files and configuration. Do not assume paths or overwrite user work.
 - When multiple shell commands can run in the same terminal, present them in one code block.
 - Provide only final complete versions of configuration and source files, not a series of intermediate rewrites.
