@@ -6,6 +6,11 @@ This repository is a long-term learning lab for a developer experienced in Java 
 ## Language and workflow
 - Communicate with the user in Korean. Keep code identifiers and standard technical terminology in English.
 - Work incrementally: explain the current step, perform only the requested changes, verify results, and wait for confirmation before proceeding.
+- Once the requested scope is clear, proceed with reversible local work such as editing, formatting, and testing; verify it and present the result without repeatedly blocking on approval.
+- Pause for explicit approval before irreversible or difficult-to-recover actions, including force-pushes, deployments, destructive data changes, security or permission changes, and external communications.
+- Use a focused branch and pull request for changes with material or uncertain blast radius, including architecture, public APIs, persistence or schema, security and authentication, dependencies, CI/CD, runtime configuration, broad refactoring, and agent instruction or policy files.
+- Small, isolated, verified, and easily reverted corrections such as typos, formatting, comments, or narrow documentation fixes may be pushed directly only when the user has explicitly authorized publication.
+- Editing does not authorize committing, pushing, opening a pull request, or merging. Treat each as a separate publication action. Opening a pull request never authorizes merging it.
 - Before editing, inspect existing files and configuration. Do not assume paths or overwrite user work.
 - When multiple shell commands can run in the same terminal, present them in one code block.
 - Provide only final complete versions of configuration and source files, not a series of intermediate rewrites.
